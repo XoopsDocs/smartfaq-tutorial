@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS SmartFAQ Tutorial
+  structure:
+    - type: space
+      key: space-smartfaq-tutorial
+      title: XOOPS SmartFAQ Tutorial
+      path: smartfaq-tutorial
+      default: true
+      content:
+        directory: ./
